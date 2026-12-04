@@ -3,7 +3,7 @@ export const RUBIK_COLORS = {
   DOWN: 0xffff00, // yellow
   FRONT: 0x00ff00, // green
   BACK: 0xffffff, // white
-  RIGHT: 0x0000ff, // blue
+  RIGHT: 0x0000ff, // blu
   LEFT: 0xff8c00, // orange
   NONE: 0x111111, // inner / hidden
 };
